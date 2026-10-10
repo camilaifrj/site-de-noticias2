@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Atividade 2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+        }
+
+        header {
+            background-color: #4EA664;
+            color: white;
+            padding: 25px 8%;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin-top: 8px;
+            font-size: 15px;
+        }
+
+        nav {
+            background-color: #287a45;
+            padding-left: 8%;
+            border-bottom: 4px solid #A9D9C2;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #1f6238;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #dddddd;
+        }
+
+        main {
+            width: 80%;
+            margin: 30px auto;
+        }
+
+        .noticia {
+            width: 65%;
+            float: left;
+            padding-right: 30px;
+        }
+
+        .noticia img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            border-radius: 5px;
+        }
+
+        .noticia h2 {
+            color: #287a45;
+            font-size: 28px;
+            margin-top: 20px;
+            margin-bottom: 12px;
+        }
+
+        .noticia h3 {
+            color: #287a45;
+            font-size: 20px;
+            margin-top: 25px;
+        }
+
+        .noticia p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .noticia ul {
+            line-height: 2;
+            padding-left: 25px;
+        }
+
+        .noticia a {
+            color: #287a45;
+            font-weight: bold;
+        }
+
+        /* BARRA LATERAL */
+
+        .lateral {
+            width: 32%;
+            float: right;
+            background-color: #f3f8f5;
+            border-top: 5px solid #4EA664;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .lateral h3 {
+            margin-top: 0;
+            color: #287a45;
+        }
+
+        .lateral p {
+            line-height: 1.6;
+        }
+
+        /* DISCIPLINAS */
+
+        .disciplinas {
+            clear: both;
+            padding-top: 35px;
+        }
+
+        .disciplinas h2 {
+            color: #287a45;
+            border-bottom: 3px solid #4EA664;
+            padding-bottom: 10px;
+        }
+
+        .disciplinas h3 {
+            background-color: #e8f5ed;
+            color: #287a45;
+            padding: 12px;
+            border-left: 5px solid #4EA664;
+        }
+
+        .disciplinas ol {
+            line-height: 2;
+            padding-left: 25px;
+        }
+
+        .disciplinas li {
+            padding: 3px;
+        }
+
+        footer {
+            clear: both;
+            margin-top: 50px;
+            background-color: #287a45;
+            color: white;
+            padding: 25px 8%;
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+
+        footer a {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>JORNAL IFRJ - Notícias</h1>
+
+        <p>
+            <i>Notícias e Informações do Campus Arraial do Cabo!</i>
+        </p>
+
+    </header>
+
+    <nav>
+
+        <a href="#">Início</a>
+        <a href="#">Notícias</a>
+        <a href="#">Campus</a>
+        <a href="#">Turmas</a>
+        <a href="#">Disciplinas</a>
+
+    </nav>
+
+    <main>
+
+        <section class="noticia">
+
+            <img src="IFRJ_Arraial.jpg" alt="Imagem do IFRJ - Campus de Arraial do Cabo">
+            <h2> Volta às Aulas no IFRJ: Sejam Todos Bem-Vindos! </h2>
+
+            <p>
+                É com grande alegria que o <b> Instituto Federal do Rio de Janeiro (Campus Arraial do Cabo) </b> 
+                dá as boas-vindas a todos os estudantes, veteranos e novatos, para o início de mais um semestre letivo!
+            </p>
+
+            <p>
+                Desejamos que este período seja repleto de <i> aprendizado, conquistas e novos desafios </i>.
+            </p>
+
+            <h3> Principais dicas para ter um bom semestre: </h3>
+
+            <ul>
+                <li>
+                    <b> Organização: </b> acompanhe os horários das suas aulas diariamente
+                </li>
+                <li>
+                    <b> Participação: </b> fique atento aos
+                    <u> projetos de extensão e pesquisa </u>
+                    do campus
+                </li>
+                <li>
+                    <b> Apoio mútuo: </b> ajude seus colegas e participe das atividades extras
+                </li>
+            </ul>
+
+            <p>
+                Para conferir avisos da diretoria e comunicados do campus, 
+                <a href="https://www.ifrj.edu.br"> <u> clique aqui para acessar o portal oficial do IFRJ </u> </a>.
+            </p>
+
+        </section>
+
+        <aside class="lateral">
+            <h3>Jornal IFRJ</h3>
+            <p> Notícias e informações do Campus Arraial do Cabo. </p>
+            <hr>
+            <p>
+                Confira as principais informações sobre o início do semestre e a turma INF261.
+            </p>
+        </aside>
+
+        <section class="disciplinas">
+
+            <h2>Sobre a Turma INF261!</h2>
+
+            <p>
+                Confira abaixo a lista de disciplinas que farão parte do
+                <u> 6º Período </u> neste semestre:
+            </p>
+            
+            <h3> Disciplinas Confirmadas: </h3>
+
+            <ol>
+                <li><b> LPLB VI </b></li>
+                <li><b> História VI </b></li>
+                <li><b> Biologia VI </b></li>
+                <li><b> Física V </b></li>
+                <li><b> Matemática VI </b></li>
+                <li><b> Inglês Instrumental IV </b></li>
+                <li><b> Tecnologias Computacionais </b></li>
+                <li><b> Projeto Computacional II </b></li>
+                <li><b> Mid Tec Amb Soc </b></li>
+                <li><b> Educação Física VI </b></li>
+            </ol>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <hr>
+        <p>
+            <b>Jornal IFRJ</b> - Camila L. S. Ferreira
+        </p>
+        <p>
+            Feito com base em:
+            <a href="https://www.w3schools.com/">W3Schools</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
